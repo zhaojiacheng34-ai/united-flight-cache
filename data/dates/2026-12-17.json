@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T07:00:49.676682+00:00",
+  "generatedAt": "2026-12-16T18:59:58.056619+00:00",
   "flights": [
     {
       "id": "EWR-PIT-2026-12-17-09:00-10:41-101-234-0",
@@ -229,6 +229,66 @@
       "updatedAt": "2026-12-16T07:00:29.117715+00:00"
     },
     {
+      "id": "ORD-ATL-2026-12-17-07:00-10:07-127-266-0",
+      "origin": "ORD",
+      "destination": "ATL",
+      "destinationCity": "Hartsfield-Jackson Atlanta International Airport",
+      "date": "2026-12-17",
+      "departure": "07:00",
+      "arrival": "10:07",
+      "duration": 127,
+      "price": 266,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:38.319087+00:00"
+    },
+    {
+      "id": "ORD-ATL-2026-12-17-10:41-13:48-127-266-1",
+      "origin": "ORD",
+      "destination": "ATL",
+      "destinationCity": "Hartsfield-Jackson Atlanta International Airport",
+      "date": "2026-12-17",
+      "departure": "10:41",
+      "arrival": "13:48",
+      "duration": 127,
+      "price": 266,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:38.319110+00:00"
+    },
+    {
+      "id": "ORD-ATL-2026-12-17-14:30-17:37-127-266-2",
+      "origin": "ORD",
+      "destination": "ATL",
+      "destinationCity": "Hartsfield-Jackson Atlanta International Airport",
+      "date": "2026-12-17",
+      "departure": "14:30",
+      "arrival": "17:37",
+      "duration": 127,
+      "price": 266,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:38.319117+00:00"
+    },
+    {
+      "id": "ORD-ATL-2026-12-17-18:00-21:17-137-266-3",
+      "origin": "ORD",
+      "destination": "ATL",
+      "destinationCity": "Hartsfield-Jackson Atlanta International Airport",
+      "date": "2026-12-17",
+      "departure": "18:00",
+      "arrival": "21:17",
+      "duration": 137,
+      "price": 266,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:38.319124+00:00"
+    },
+    {
       "id": "EWR-ORD-2026-12-17-07:07-09:00-173-268-0",
       "origin": "EWR",
       "destination": "ORD",
@@ -304,6 +364,156 @@
       "updatedAt": "2026-12-16T07:00:25.444236+00:00"
     },
     {
+      "id": "ORD-BUF-2026-12-17-06:59-09:47-108-271-0",
+      "origin": "ORD",
+      "destination": "BUF",
+      "destinationCity": "Buffalo Niagara International Airport",
+      "date": "2026-12-17",
+      "departure": "06:59",
+      "arrival": "09:47",
+      "duration": 108,
+      "price": 271,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0JVRkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:46.119302+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-06:00-09:13-133-283-0",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "06:00",
+      "arrival": "09:13",
+      "duration": 133,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748805+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-07:00-09:59-119-283-1",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "07:00",
+      "arrival": "09:59",
+      "duration": 119,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748829+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-07:55-10:54-119-283-2",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "07:55",
+      "arrival": "10:54",
+      "duration": 119,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748860+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-09:00-12:16-136-283-3",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "09:00",
+      "arrival": "12:16",
+      "duration": 136,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748869+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-14:00-17:13-133-283-4",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "14:00",
+      "arrival": "17:13",
+      "duration": 133,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748875+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-15:10-18:23-133-283-5",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "15:10",
+      "arrival": "18:23",
+      "duration": 133,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748880+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-16:00-19:13-133-283-6",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "16:00",
+      "arrival": "19:13",
+      "duration": 133,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748886+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-18:00-21:05-125-283-7",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "18:00",
+      "arrival": "21:05",
+      "duration": 125,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748892+00:00"
+    },
+    {
+      "id": "ORD-DCA-2026-12-17-19:45-22:45-120-283-8",
+      "origin": "ORD",
+      "destination": "DCA",
+      "destinationCity": "Ronald Reagan Washington National Airport",
+      "date": "2026-12-17",
+      "departure": "19:45",
+      "arrival": "22:45",
+      "duration": 120,
+      "price": 283,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:53.748897+00:00"
+    },
+    {
       "id": "EWR-PWM-2026-12-17-07:30-09:07-97-284-0",
       "origin": "EWR",
       "destination": "PWM",
@@ -317,6 +527,36 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA1BXTUIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:31.088821+00:00"
+    },
+    {
+      "id": "ORD-SRQ-2026-12-17-13:30-17:27-177-289-0",
+      "origin": "ORD",
+      "destination": "SRQ",
+      "destinationCity": "Sarasota Bradenton International Airport",
+      "date": "2026-12-17",
+      "departure": "13:30",
+      "arrival": "17:27",
+      "duration": 177,
+      "price": 289,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NSUUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:49.902679+00:00"
+    },
+    {
+      "id": "ORD-SRQ-2026-12-17-18:00-21:59-179-289-1",
+      "origin": "ORD",
+      "destination": "SRQ",
+      "destinationCity": "Sarasota Bradenton International Airport",
+      "date": "2026-12-17",
+      "departure": "18:00",
+      "arrival": "21:59",
+      "duration": 179,
+      "price": 289,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NSUUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:49.902702+00:00"
     },
     {
       "id": "EWR-DCA-2026-12-17-17:15-18:44-89-294-3",
@@ -347,6 +587,66 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA0NIU0IBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T06:59:49.021055+00:00"
+    },
+    {
+      "id": "ORD-STL-2026-12-17-09:00-10:42-102-308-0",
+      "origin": "ORD",
+      "destination": "STL",
+      "destinationCity": "St. Louis Lambert International Airport",
+      "date": "2026-12-17",
+      "departure": "09:00",
+      "arrival": "10:42",
+      "duration": 102,
+      "price": 308,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:50.543147+00:00"
+    },
+    {
+      "id": "ORD-STL-2026-12-17-19:51-21:22-91-308-1",
+      "origin": "ORD",
+      "destination": "STL",
+      "destinationCity": "St. Louis Lambert International Airport",
+      "date": "2026-12-17",
+      "departure": "19:51",
+      "arrival": "21:22",
+      "duration": 91,
+      "price": 308,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:50.543172+00:00"
+    },
+    {
+      "id": "ORD-STL-2026-12-17-22:00-23:38-98-308-2",
+      "origin": "ORD",
+      "destination": "STL",
+      "destinationCity": "St. Louis Lambert International Airport",
+      "date": "2026-12-17",
+      "departure": "22:00",
+      "arrival": "23:38",
+      "duration": 98,
+      "price": 308,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:50.543180+00:00"
+    },
+    {
+      "id": "ORD-PIT-2026-12-17-21:20-23:59-99-310-0",
+      "origin": "ORD",
+      "destination": "PIT",
+      "destinationCity": "Pittsburgh International Airport",
+      "date": "2026-12-17",
+      "departure": "21:20",
+      "arrival": "23:59",
+      "duration": 99,
+      "price": 310,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1BJVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:33.073240+00:00"
     },
     {
       "id": "EWR-MIA-2026-12-17-06:45-10:04-199-316-0",
@@ -559,6 +859,51 @@
       "updatedAt": "2026-12-16T07:00:15.915763+00:00"
     },
     {
+      "id": "ORD-TUS-2026-12-17-07:05-10:39-274-320-0",
+      "origin": "ORD",
+      "destination": "TUS",
+      "destinationCity": "Tucson International Airport",
+      "date": "2026-12-17",
+      "departure": "07:05",
+      "arrival": "10:39",
+      "duration": 274,
+      "price": 320,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1RVU0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:55.134929+00:00"
+    },
+    {
+      "id": "ORD-TUS-2026-12-17-20:05-23:36-271-320-1",
+      "origin": "ORD",
+      "destination": "TUS",
+      "destinationCity": "Tucson International Airport",
+      "date": "2026-12-17",
+      "departure": "20:05",
+      "arrival": "23:36",
+      "duration": 271,
+      "price": 320,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1RVU0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:55.134954+00:00"
+    },
+    {
+      "id": "ORD-ELP-2026-12-17-19:45-22:36-231-322-0",
+      "origin": "ORD",
+      "destination": "ELP",
+      "destinationCity": "El Paso International Airport",
+      "date": "2026-12-17",
+      "departure": "19:45",
+      "arrival": "22:36",
+      "duration": 231,
+      "price": 322,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0VMUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:57.541126+00:00"
+    },
+    {
       "id": "EWR-IAD-2026-12-17-09:58-11:39-101-329-2",
       "origin": "EWR",
       "destination": "IAD",
@@ -587,6 +932,141 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA0lBREIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:07.127824+00:00"
+    },
+    {
+      "id": "ORD-MSP-2026-12-17-06:59-08:45-106-329-0",
+      "origin": "ORD",
+      "destination": "MSP",
+      "destinationCity": "Minneapolis-Saint Paul International Airport",
+      "date": "2026-12-17",
+      "departure": "06:59",
+      "arrival": "08:45",
+      "duration": 106,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:25.226178+00:00"
+    },
+    {
+      "id": "ORD-MEM-2026-12-17-07:35-09:50-135-329-0",
+      "origin": "ORD",
+      "destination": "MEM",
+      "destinationCity": "Frederick W. Smith International Airport",
+      "date": "2026-12-17",
+      "departure": "07:35",
+      "arrival": "09:50",
+      "duration": 135,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01FTUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:19.839031+00:00"
+    },
+    {
+      "id": "ORD-MSP-2026-12-17-08:40-10:18-98-329-1",
+      "origin": "ORD",
+      "destination": "MSP",
+      "destinationCity": "Minneapolis-Saint Paul International Airport",
+      "date": "2026-12-17",
+      "departure": "08:40",
+      "arrival": "10:18",
+      "duration": 98,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:25.226201+00:00"
+    },
+    {
+      "id": "ORD-MSP-2026-12-17-10:32-12:24-112-329-2",
+      "origin": "ORD",
+      "destination": "MSP",
+      "destinationCity": "Minneapolis-Saint Paul International Airport",
+      "date": "2026-12-17",
+      "departure": "10:32",
+      "arrival": "12:24",
+      "duration": 112,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:25.226209+00:00"
+    },
+    {
+      "id": "ORD-MSP-2026-12-17-12:44-14:34-110-329-3",
+      "origin": "ORD",
+      "destination": "MSP",
+      "destinationCity": "Minneapolis-Saint Paul International Airport",
+      "date": "2026-12-17",
+      "departure": "12:44",
+      "arrival": "14:34",
+      "duration": 110,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:25.226216+00:00"
+    },
+    {
+      "id": "ORD-MEM-2026-12-17-12:45-14:53-128-329-1",
+      "origin": "ORD",
+      "destination": "MEM",
+      "destinationCity": "Frederick W. Smith International Airport",
+      "date": "2026-12-17",
+      "departure": "12:45",
+      "arrival": "14:53",
+      "duration": 128,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01FTUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:19.839055+00:00"
+    },
+    {
+      "id": "ORD-MEM-2026-12-17-15:35-17:43-128-329-2",
+      "origin": "ORD",
+      "destination": "MEM",
+      "destinationCity": "Frederick W. Smith International Airport",
+      "date": "2026-12-17",
+      "departure": "15:35",
+      "arrival": "17:43",
+      "duration": 128,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01FTUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:19.839062+00:00"
+    },
+    {
+      "id": "ORD-MEM-2026-12-17-21:33-23:44-131-329-3",
+      "origin": "ORD",
+      "destination": "MEM",
+      "destinationCity": "Frederick W. Smith International Airport",
+      "date": "2026-12-17",
+      "departure": "21:33",
+      "arrival": "23:44",
+      "duration": 131,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01FTUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:19.839068+00:00"
+    },
+    {
+      "id": "ORD-MSP-2026-12-17-21:54-23:30-96-329-4",
+      "origin": "ORD",
+      "destination": "MSP",
+      "destinationCity": "Minneapolis-Saint Paul International Airport",
+      "date": "2026-12-17",
+      "departure": "21:54",
+      "arrival": "23:30",
+      "duration": 96,
+      "price": 329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:25.226222+00:00"
     },
     {
       "id": "EWR-ROC-2026-12-17-10:30-12:02-92-330-0",
@@ -649,6 +1129,21 @@
       "updatedAt": "2026-12-16T06:59:39.242472+00:00"
     },
     {
+      "id": "ORD-SRQ-2026-12-17-11:10-15:13-183-340-2",
+      "origin": "ORD",
+      "destination": "SRQ",
+      "destinationCity": "Sarasota Bradenton International Airport",
+      "date": "2026-12-17",
+      "departure": "11:10",
+      "arrival": "15:13",
+      "duration": 183,
+      "price": 340,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NSUUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:49.902710+00:00"
+    },
+    {
       "id": "EWR-MCO-2026-12-17-06:00-09:03-183-351-8",
       "origin": "EWR",
       "destination": "MCO",
@@ -662,6 +1157,126 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA01DT0IBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:15.915768+00:00"
+    },
+    {
+      "id": "ORD-GRR-2026-12-17-05:59-08:10-71-351-0",
+      "origin": "ORD",
+      "destination": "GRR",
+      "destinationCity": "Gerald R. Ford International Airport",
+      "date": "2026-12-17",
+      "departure": "05:59",
+      "arrival": "08:10",
+      "duration": 71,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:04.396481+00:00"
+    },
+    {
+      "id": "ORD-OKC-2026-12-17-10:01-12:46-165-351-0",
+      "origin": "ORD",
+      "destination": "OKC",
+      "destinationCity": "Will Rogers International Airport",
+      "date": "2026-12-17",
+      "departure": "10:01",
+      "arrival": "12:46",
+      "duration": 165,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09LQ0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:27.894976+00:00"
+    },
+    {
+      "id": "ORD-OKC-2026-12-17-13:30-16:12-162-351-1",
+      "origin": "ORD",
+      "destination": "OKC",
+      "destinationCity": "Will Rogers International Airport",
+      "date": "2026-12-17",
+      "departure": "13:30",
+      "arrival": "16:12",
+      "duration": 162,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09LQ0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:27.895000+00:00"
+    },
+    {
+      "id": "ORD-GRR-2026-12-17-15:25-17:44-79-351-1",
+      "origin": "ORD",
+      "destination": "GRR",
+      "destinationCity": "Gerald R. Ford International Airport",
+      "date": "2026-12-17",
+      "departure": "15:25",
+      "arrival": "17:44",
+      "duration": 79,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:04.396505+00:00"
+    },
+    {
+      "id": "ORD-OKC-2026-12-17-16:30-19:12-162-351-2",
+      "origin": "ORD",
+      "destination": "OKC",
+      "destinationCity": "Will Rogers International Airport",
+      "date": "2026-12-17",
+      "departure": "16:30",
+      "arrival": "19:12",
+      "duration": 162,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09LQ0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:27.895008+00:00"
+    },
+    {
+      "id": "ORD-OKC-2026-12-17-19:50-22:35-165-351-3",
+      "origin": "ORD",
+      "destination": "OKC",
+      "destinationCity": "Will Rogers International Airport",
+      "date": "2026-12-17",
+      "departure": "19:50",
+      "arrival": "22:35",
+      "duration": 165,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09LQ0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:27.895014+00:00"
+    },
+    {
+      "id": "ORD-GRR-2026-12-17-20:30-22:47-77-351-2",
+      "origin": "ORD",
+      "destination": "GRR",
+      "destinationCity": "Gerald R. Ford International Airport",
+      "date": "2026-12-17",
+      "departure": "20:30",
+      "arrival": "22:47",
+      "duration": 77,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:04.396512+00:00"
+    },
+    {
+      "id": "ORD-GRR-2026-12-17-21:43-23:59-76-351-3",
+      "origin": "ORD",
+      "destination": "GRR",
+      "destinationCity": "Gerald R. Ford International Airport",
+      "date": "2026-12-17",
+      "departure": "21:43",
+      "arrival": "23:59",
+      "duration": 76,
+      "price": 351,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:04.396519+00:00"
     },
     {
       "id": "EWR-STL-2026-12-17-10:47-12:42-175-355-0",
@@ -694,6 +1309,21 @@
       "updatedAt": "2026-12-16T07:00:43.993205+00:00"
     },
     {
+      "id": "ORD-PIT-2026-12-17-15:55-18:40-105-365-1",
+      "origin": "ORD",
+      "destination": "PIT",
+      "destinationCity": "Pittsburgh International Airport",
+      "date": "2026-12-17",
+      "departure": "15:55",
+      "arrival": "18:40",
+      "duration": 105,
+      "price": 365,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1BJVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:33.073264+00:00"
+    },
+    {
       "id": "EWR-GSO-2026-12-17-11:45-13:36-111-369-0",
       "origin": "EWR",
       "destination": "GSO",
@@ -722,6 +1352,21 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA0dTT0IBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:03.424552+00:00"
+    },
+    {
+      "id": "ORD-SAT-2026-12-17-19:45-22:59-194-373-0",
+      "origin": "ORD",
+      "destination": "SAT",
+      "destinationCity": "San Antonio International Airport",
+      "date": "2026-12-17",
+      "departure": "19:45",
+      "arrival": "22:59",
+      "duration": 194,
+      "price": 373,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NBVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:41.457164+00:00"
     },
     {
       "id": "EWR-ATL-2026-12-17-06:30-09:06-156-379-1",
@@ -844,6 +1489,21 @@
       "updatedAt": "2026-12-16T07:00:46.670374+00:00"
     },
     {
+      "id": "ORD-TUS-2026-12-17-09:10-12:47-277-391-2",
+      "origin": "ORD",
+      "destination": "TUS",
+      "destinationCity": "Tucson International Airport",
+      "date": "2026-12-17",
+      "departure": "09:10",
+      "arrival": "12:47",
+      "duration": 277,
+      "price": 391,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1RVU0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:55.134961+00:00"
+    },
+    {
       "id": "EWR-RSW-2026-12-17-07:00-10:23-203-395-0",
       "origin": "EWR",
       "destination": "RSW",
@@ -964,6 +1624,36 @@
       "updatedAt": "2026-12-16T07:00:09.364065+00:00"
     },
     {
+      "id": "ORD-GSP-2026-12-17-06:29-09:27-118-407-0",
+      "origin": "ORD",
+      "destination": "GSP",
+      "destinationCity": "Greenville-Spartanburg International Airport",
+      "date": "2026-12-17",
+      "departure": "06:29",
+      "arrival": "09:27",
+      "duration": 118,
+      "price": 407,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dTUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:05.569381+00:00"
+    },
+    {
+      "id": "ORD-GSP-2026-12-17-17:50-20:51-121-407-1",
+      "origin": "ORD",
+      "destination": "GSP",
+      "destinationCity": "Greenville-Spartanburg International Airport",
+      "date": "2026-12-17",
+      "departure": "17:50",
+      "arrival": "20:51",
+      "duration": 121,
+      "price": 407,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dTUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:05.569405+00:00"
+    },
+    {
       "id": "EWR-BTV-2026-12-17-07:30-09:06-96-412-0",
       "origin": "EWR",
       "destination": "BTV",
@@ -1037,6 +1727,51 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA09SRkIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:25.995475+00:00"
+    },
+    {
+      "id": "ORD-SYR-2026-12-17-06:29-09:35-126-413-0",
+      "origin": "ORD",
+      "destination": "SYR",
+      "destinationCity": "Syracuse Hancock International Airport",
+      "date": "2026-12-17",
+      "departure": "06:29",
+      "arrival": "09:35",
+      "duration": 126,
+      "price": 413,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NZUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:52.733527+00:00"
+    },
+    {
+      "id": "ORD-SYR-2026-12-17-13:49-16:49-120-413-1",
+      "origin": "ORD",
+      "destination": "SYR",
+      "destinationCity": "Syracuse Hancock International Airport",
+      "date": "2026-12-17",
+      "departure": "13:49",
+      "arrival": "16:49",
+      "duration": 120,
+      "price": 413,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NZUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:52.733550+00:00"
+    },
+    {
+      "id": "ORD-SYR-2026-12-17-18:28-21:30-122-413-2",
+      "origin": "ORD",
+      "destination": "SYR",
+      "destinationCity": "Syracuse Hancock International Airport",
+      "date": "2026-12-17",
+      "departure": "18:28",
+      "arrival": "21:30",
+      "duration": 122,
+      "price": 413,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NZUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:52.733558+00:00"
     },
     {
       "id": "EWR-ORD-2026-12-17-06:00-07:52-172-414-5",
@@ -1339,6 +2074,21 @@
       "updatedAt": "2026-12-16T06:59:42.013675+00:00"
     },
     {
+      "id": "ORD-HNL-2026-12-17-12:45-18:13-568-474-0",
+      "origin": "ORD",
+      "destination": "HNL",
+      "destinationCity": "Daniel K. Inouye International Airport",
+      "date": "2026-12-17",
+      "departure": "12:45",
+      "arrival": "18:13",
+      "duration": 568,
+      "price": 474,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0hOTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:07.805520+00:00"
+    },
+    {
       "id": "EWR-SFO-2026-12-17-09:00-12:30-390-479-0",
       "origin": "EWR",
       "destination": "SFO",
@@ -1382,6 +2132,36 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA1NGT0IBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:39.887515+00:00"
+    },
+    {
+      "id": "ORD-GRR-2026-12-17-17:45-20:04-79-479-4",
+      "origin": "ORD",
+      "destination": "GRR",
+      "destinationCity": "Gerald R. Ford International Airport",
+      "date": "2026-12-17",
+      "departure": "17:45",
+      "arrival": "20:04",
+      "duration": 79,
+      "price": 479,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:04.396525+00:00"
+    },
+    {
+      "id": "ORD-OMA-2026-12-17-18:22-20:25-123-479-0",
+      "origin": "ORD",
+      "destination": "OMA",
+      "destinationCity": "Eppley Airfield",
+      "date": "2026-12-17",
+      "departure": "18:22",
+      "arrival": "20:25",
+      "duration": 123,
+      "price": 479,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09NQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:28.474395+00:00"
     },
     {
       "id": "EWR-SLC-2026-12-17-06:49-10:10-321-480-0",
@@ -1472,6 +2252,21 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA1NBTkIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:35.510924+00:00"
+    },
+    {
+      "id": "ORD-ANC-2026-12-17-15:30-19:23-413-489-0",
+      "origin": "ORD",
+      "destination": "ANC",
+      "destinationCity": "Ted Stevens Anchorage International Airport",
+      "date": "2026-12-17",
+      "departure": "15:30",
+      "arrival": "19:23",
+      "duration": 413,
+      "price": 489,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FOQ0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:37.251548+00:00"
     },
     {
       "id": "EWR-CLT-2026-12-17-07:04-09:23-139-509-0",
@@ -1577,6 +2372,36 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:02.809639+00:00"
+    },
+    {
+      "id": "ORD-AVL-2026-12-17-13:55-16:55-120-528-0",
+      "origin": "ORD",
+      "destination": "AVL",
+      "destinationCity": "Asheville Regional Airport",
+      "date": "2026-12-17",
+      "departure": "13:55",
+      "arrival": "16:55",
+      "duration": 120,
+      "price": 528,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FWTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:39.722167+00:00"
+    },
+    {
+      "id": "ORD-AVL-2026-12-17-18:28-21:38-130-528-1",
+      "origin": "ORD",
+      "destination": "AVL",
+      "destinationCity": "Asheville Regional Airport",
+      "date": "2026-12-17",
+      "departure": "18:28",
+      "arrival": "21:38",
+      "duration": 130,
+      "price": 528,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FWTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:39.722191+00:00"
     },
     {
       "id": "EWR-MKE-2026-12-17-08:35-10:24-169-539-0",
@@ -1699,6 +2524,36 @@
       "updatedAt": "2026-12-16T07:00:38.961099+00:00"
     },
     {
+      "id": "ORD-OGG-2026-12-17-09:20-14:40-560-554-0",
+      "origin": "ORD",
+      "destination": "OGG",
+      "destinationCity": "Kahului Airport",
+      "date": "2026-12-17",
+      "departure": "09:20",
+      "arrival": "14:40",
+      "duration": 560,
+      "price": 554,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09HR0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:27.247264+00:00"
+    },
+    {
+      "id": "ORD-HNL-2026-12-17-09:25-14:53-568-554-1",
+      "origin": "ORD",
+      "destination": "HNL",
+      "destinationCity": "Daniel K. Inouye International Airport",
+      "date": "2026-12-17",
+      "departure": "09:25",
+      "arrival": "14:53",
+      "duration": 568,
+      "price": 554,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0hOTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:07.805544+00:00"
+    },
+    {
       "id": "EWR-CVG-2026-12-17-08:23-10:52-149-559-3",
       "origin": "EWR",
       "destination": "CVG",
@@ -1742,6 +2597,66 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:21.460085+00:00"
+    },
+    {
+      "id": "ORD-ROA-2026-12-17-10:25-13:30-125-559-0",
+      "origin": "ORD",
+      "destination": "ROA",
+      "destinationCity": "Roanoke-Blacksburg Airport",
+      "date": "2026-12-17",
+      "departure": "10:25",
+      "arrival": "13:30",
+      "duration": 125,
+      "price": 559,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1JPQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:38.947062+00:00"
+    },
+    {
+      "id": "ORD-GSP-2026-12-17-13:55-16:54-119-559-2",
+      "origin": "ORD",
+      "destination": "GSP",
+      "destinationCity": "Greenville-Spartanburg International Airport",
+      "date": "2026-12-17",
+      "departure": "13:55",
+      "arrival": "16:54",
+      "duration": 119,
+      "price": 559,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dTUEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:05.569413+00:00"
+    },
+    {
+      "id": "ORD-ROA-2026-12-17-14:15-17:18-123-559-1",
+      "origin": "ORD",
+      "destination": "ROA",
+      "destinationCity": "Roanoke-Blacksburg Airport",
+      "date": "2026-12-17",
+      "departure": "14:15",
+      "arrival": "17:18",
+      "duration": 123,
+      "price": 559,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1JPQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:38.947085+00:00"
+    },
+    {
+      "id": "ORD-ROA-2026-12-17-17:50-20:58-128-559-2",
+      "origin": "ORD",
+      "destination": "ROA",
+      "destinationCity": "Roanoke-Blacksburg Airport",
+      "date": "2026-12-17",
+      "departure": "17:50",
+      "arrival": "20:58",
+      "duration": 128,
+      "price": 559,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1JPQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:38.947093+00:00"
     },
     {
       "id": "EWR-ATL-2026-12-17-19:59-22:32-153-569-3",
@@ -1789,6 +2704,36 @@
       "updatedAt": "2026-12-16T06:59:40.167696+00:00"
     },
     {
+      "id": "ORD-DFW-2026-12-17-10:39-13:31-172-589-0",
+      "origin": "ORD",
+      "destination": "DFW",
+      "destinationCity": "Dallas Fort Worth International Airport",
+      "date": "2026-12-17",
+      "departure": "10:39",
+      "arrival": "13:31",
+      "duration": 172,
+      "price": 589,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RGV0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:54.504654+00:00"
+    },
+    {
+      "id": "ORD-DFW-2026-12-17-20:03-22:52-169-589-1",
+      "origin": "ORD",
+      "destination": "DFW",
+      "destinationCity": "Dallas Fort Worth International Airport",
+      "date": "2026-12-17",
+      "departure": "20:03",
+      "arrival": "22:52",
+      "duration": 169,
+      "price": 589,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RGV0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:54.504677+00:00"
+    },
+    {
       "id": "EWR-BOS-2026-12-17-08:00-09:17-77-609-4",
       "origin": "EWR",
       "destination": "BOS",
@@ -1817,6 +2762,36 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA1BXTUIBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:31.088844+00:00"
+    },
+    {
+      "id": "ORD-OMA-2026-12-17-15:50-17:47-117-609-1",
+      "origin": "ORD",
+      "destination": "OMA",
+      "destinationCity": "Eppley Airfield",
+      "date": "2026-12-17",
+      "departure": "15:50",
+      "arrival": "17:47",
+      "duration": 117,
+      "price": 609,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09NQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:28.474420+00:00"
+    },
+    {
+      "id": "ORD-PIT-2026-12-17-17:54-20:41-107-609-2",
+      "origin": "ORD",
+      "destination": "PIT",
+      "destinationCity": "Pittsburgh International Airport",
+      "date": "2026-12-17",
+      "departure": "17:54",
+      "arrival": "20:41",
+      "duration": 107,
+      "price": 609,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1BJVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:33.073272+00:00"
     },
     {
       "id": "EWR-IAH-2026-12-17-05:30-08:44-254-619-0",
@@ -1954,6 +2929,66 @@
       "updatedAt": "2026-12-16T07:00:42.449104+00:00"
     },
     {
+      "id": "ORD-SBA-2026-12-17-10:25-13:15-290-644-0",
+      "origin": "ORD",
+      "destination": "SBA",
+      "destinationCity": "Santa Barbara Airport",
+      "date": "2026-12-17",
+      "departure": "10:25",
+      "arrival": "13:15",
+      "duration": 290,
+      "price": 644,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NCQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:42.511070+00:00"
+    },
+    {
+      "id": "ORD-RNO-2026-12-17-10:46-13:28-282-644-0",
+      "origin": "ORD",
+      "destination": "RNO",
+      "destinationCity": "Reno-Tahoe International Airport",
+      "date": "2026-12-17",
+      "departure": "10:46",
+      "arrival": "13:28",
+      "duration": 282,
+      "price": 644,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1JOT0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:38.200487+00:00"
+    },
+    {
+      "id": "ORD-BUF-2026-12-17-10:13-13:03-110-649-1",
+      "origin": "ORD",
+      "destination": "BUF",
+      "destinationCity": "Buffalo Niagara International Airport",
+      "date": "2026-12-17",
+      "departure": "10:13",
+      "arrival": "13:03",
+      "duration": 110,
+      "price": 649,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0JVRkIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:58:46.119326+00:00"
+    },
+    {
+      "id": "ORD-OMA-2026-12-17-12:40-14:35-115-649-2",
+      "origin": "ORD",
+      "destination": "OMA",
+      "destinationCity": "Eppley Airfield",
+      "date": "2026-12-17",
+      "departure": "12:40",
+      "arrival": "14:35",
+      "duration": 115,
+      "price": 649,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09NQUIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:28.474428+00:00"
+    },
+    {
       "id": "EWR-SFO-2026-12-17-18:05-21:50-405-659-5",
       "origin": "EWR",
       "destination": "SFO",
@@ -1999,6 +3034,21 @@
       "updatedAt": "2026-12-16T07:00:05.983769+00:00"
     },
     {
+      "id": "ORD-SAT-2026-12-17-09:25-12:40-195-679-1",
+      "origin": "ORD",
+      "destination": "SAT",
+      "destinationCity": "San Antonio International Airport",
+      "date": "2026-12-17",
+      "departure": "09:25",
+      "arrival": "12:40",
+      "duration": 195,
+      "price": 679,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NBVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:41.457188+00:00"
+    },
+    {
       "id": "EWR-PWM-2026-12-17-17:01-18:30-89-689-2",
       "origin": "EWR",
       "destination": "PWM",
@@ -2014,6 +3064,21 @@
       "updatedAt": "2026-12-16T07:00:31.088850+00:00"
     },
     {
+      "id": "ORD-SJC-2026-12-17-19:45-22:45-300-705-0",
+      "origin": "ORD",
+      "destination": "SJC",
+      "destinationCity": "San Jose Mineta International Airport",
+      "date": "2026-12-17",
+      "departure": "19:45",
+      "arrival": "22:45",
+      "duration": 300,
+      "price": 705,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NKQ0IBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:47.702045+00:00"
+    },
+    {
       "id": "EWR-TYS-2026-12-17-09:16-11:56-160-759-0",
       "origin": "EWR",
       "destination": "TYS",
@@ -2027,6 +3092,51 @@
       "priceSignal": "standard economy",
       "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA1RZU0IBAUgBmAECyAEB&curr=USD&hl=en",
       "updatedAt": "2026-12-16T07:00:48.586551+00:00"
+    },
+    {
+      "id": "ORD-SAT-2026-12-17-13:30-16:54-204-869-2",
+      "origin": "ORD",
+      "destination": "SAT",
+      "destinationCity": "San Antonio International Airport",
+      "date": "2026-12-17",
+      "departure": "13:30",
+      "arrival": "16:54",
+      "duration": 204,
+      "price": 869,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NBVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:41.457195+00:00"
+    },
+    {
+      "id": "ORD-STL-2026-12-17-12:50-14:18-88-910-3",
+      "origin": "ORD",
+      "destination": "STL",
+      "destinationCity": "St. Louis Lambert International Airport",
+      "date": "2026-12-17",
+      "departure": "12:50",
+      "arrival": "14:18",
+      "duration": 88,
+      "price": 910,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NUTEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:50.543186+00:00"
+    },
+    {
+      "id": "ORD-PIT-2026-12-17-14:45-17:30-105-1329-3",
+      "origin": "ORD",
+      "destination": "PIT",
+      "destinationCity": "Pittsburgh International Airport",
+      "date": "2026-12-17",
+      "departure": "14:45",
+      "arrival": "17:30",
+      "duration": 105,
+      "price": 1329,
+      "airline": "United",
+      "priceSignal": "standard economy",
+      "buyLink": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1BJVEIBAUgBmAECyAEB&curr=USD&hl=en",
+      "updatedAt": "2026-12-16T18:59:33.073278+00:00"
     },
     {
       "id": "EWR-TYS-2026-12-17-18:29-20:54-145-1535-1",
@@ -3318,6 +4428,1279 @@
       "flightCount": 1,
       "updatedAt": "2026-12-16T07:00:49.426577+00:00",
       "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDRVdScgUSA1hOQUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|ABE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ABE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:34.199712+00:00"
+    },
+    "2026-12-17|ORD|ABQ": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ABQ",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:34.716125+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|ACK": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ACK",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:35.251263+00:00"
+    },
+    "2026-12-17|ORD|ALB": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ALB",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:35.892268+00:00"
+    },
+    "2026-12-17|ORD|AMA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "AMA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:36.469103+00:00"
+    },
+    "2026-12-17|ORD|ANC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ANC",
+      "status": "ok",
+      "flightCount": 1,
+      "updatedAt": "2026-12-16T18:58:37.251626+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FOQ0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|ASE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ASE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:37.734058+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|ATL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ATL",
+      "status": "ok",
+      "flightCount": 4,
+      "updatedAt": "2026-12-16T18:58:38.319180+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FUTEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|ATW": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ATW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:38.824492+00:00"
+    },
+    "2026-12-17|ORD|AUS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "AUS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:39.192101+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|AVL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "AVL",
+      "status": "ok",
+      "flightCount": 2,
+      "updatedAt": "2026-12-16T18:58:39.722256+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0FWTEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|BDL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BDL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:40.075074+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BFL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BFL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:40.586016+00:00"
+    },
+    "2026-12-17|ORD|BGR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BGR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:41.091827+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BHM": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BHM",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:41.591456+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BIL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BIL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:42.065751+00:00"
+    },
+    "2026-12-17|ORD|BIS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BIS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:42.433491+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BNA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BNA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:42.955425+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BOI": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BOI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:43.476271+00:00"
+    },
+    "2026-12-17|ORD|BOS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BOS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:44.019795+00:00"
+    },
+    "2026-12-17|ORD|BRO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BRO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:44.405292+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BTR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BTR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:44.921906+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|BTV": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BTV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:45.571220+00:00"
+    },
+    "2026-12-17|ORD|BUF": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BUF",
+      "status": "ok",
+      "flightCount": 2,
+      "updatedAt": "2026-12-16T18:58:46.119380+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0JVRkIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|BWI": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BWI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:46.660562+00:00"
+    },
+    "2026-12-17|ORD|BZN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "BZN",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:47.175766+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CAE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CAE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:47.679881+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CHA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CHA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:48.320791+00:00"
+    },
+    "2026-12-17|ORD|CHS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CHS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:48.815379+00:00"
+    },
+    "2026-12-17|ORD|CID": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CID",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:49.168644+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CLE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CLE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:49.524209+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CLT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CLT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:49.996527+00:00"
+    },
+    "2026-12-17|ORD|CMH": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CMH",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:50.655593+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|COS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "COS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:51.169048+00:00"
+    },
+    "2026-12-17|ORD|CPR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CPR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:51.686119+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CRP": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CRP",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:52.068592+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CVG": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CVG",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:52.592560+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|CWA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "CWA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:53.116684+00:00"
+    },
+    "2026-12-17|ORD|DCA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "DCA",
+      "status": "ok",
+      "flightCount": 9,
+      "updatedAt": "2026-12-16T18:58:53.748962+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RDQUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|DFW": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "DFW",
+      "status": "ok",
+      "flightCount": 2,
+      "updatedAt": "2026-12-16T18:58:54.504738+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0RGV0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|DLH": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "DLH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:55.003198+00:00"
+    },
+    "2026-12-17|ORD|DRO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "DRO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:55.475790+00:00"
+    },
+    "2026-12-17|ORD|DSM": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "DSM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:56.104561+00:00"
+    },
+    "2026-12-17|ORD|DTW": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "DTW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:56.610318+00:00"
+    },
+    "2026-12-17|ORD|EGE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "EGE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:57.048993+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|ELP": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ELP",
+      "status": "ok",
+      "flightCount": 1,
+      "updatedAt": "2026-12-16T18:58:57.541203+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0VMUEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|EUG": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "EUG",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:58.187078+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|EVV": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "EVV",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:58.720123+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|EWR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "EWR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:59.117052+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|FAR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "FAR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:58:59.630722+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|FAT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "FAT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:00.191350+00:00"
+    },
+    "2026-12-17|ORD|FLL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "FLL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:00.709566+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|FSD": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "FSD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:01.397616+00:00"
+    },
+    "2026-12-17|ORD|FWA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "FWA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:01.959897+00:00"
+    },
+    "2026-12-17|ORD|GEG": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "GEG",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:02.578199+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|GJT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "GJT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:03.118512+00:00"
+    },
+    "2026-12-17|ORD|GRB": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "GRB",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:03.828295+00:00"
+    },
+    "2026-12-17|ORD|GRR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "GRR",
+      "status": "ok",
+      "flightCount": 5,
+      "updatedAt": "2026-12-16T18:59:04.396592+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dSUkIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|GSO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "GSO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:04.746898+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|GSP": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "GSP",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:05.569477+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0dTUEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|HDN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "HDN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:06.058465+00:00"
+    },
+    "2026-12-17|ORD|HHH": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "HHH",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:06.410474+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|HLN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "HLN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:07.101735+00:00"
+    },
+    "2026-12-17|ORD|HNL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "HNL",
+      "status": "ok",
+      "flightCount": 2,
+      "updatedAt": "2026-12-16T18:59:07.805606+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA0hOTEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|HSV": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "HSV",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:08.313174+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|IAD": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "IAD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:08.833215+00:00"
+    },
+    "2026-12-17|ORD|IAH": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "IAH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:09.490149+00:00"
+    },
+    "2026-12-17|ORD|ICT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ICT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:10.016529+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|IDA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "IDA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:10.533494+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|ILM": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ILM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:11.032617+00:00"
+    },
+    "2026-12-17|ORD|IND": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "IND",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:11.579806+00:00"
+    },
+    "2026-12-17|ORD|JAC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "JAC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:12.122930+00:00"
+    },
+    "2026-12-17|ORD|JAN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "JAN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:12.620234+00:00"
+    },
+    "2026-12-17|ORD|JAX": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "JAX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:13.119739+00:00"
+    },
+    "2026-12-17|ORD|KOA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "KOA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:13.628431+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|LAS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LAS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:14.081055+00:00"
+    },
+    "2026-12-17|ORD|LAX": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LAX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:14.720017+00:00"
+    },
+    "2026-12-17|ORD|LBB": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LBB",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:15.073360+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|LGA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LGA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:15.445039+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|LIH": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LIH",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:15.805811+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|LIT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LIT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:16.418045+00:00"
+    },
+    "2026-12-17|ORD|LNK": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "LNK",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:16.768758+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MAF": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MAF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:17.595057+00:00"
+    },
+    "2026-12-17|ORD|MCI": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MCI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:18.073235+00:00"
+    },
+    "2026-12-17|ORD|MCO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MCO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:18.581766+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MDT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MDT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:19.108655+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MEM": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MEM",
+      "status": "ok",
+      "flightCount": 4,
+      "updatedAt": "2026-12-16T18:59:19.839134+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01FTUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|MFE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MFE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:20.299996+00:00"
+    },
+    "2026-12-17|ORD|MHT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MHT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:21.010445+00:00"
+    },
+    "2026-12-17|ORD|MIA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MIA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:21.698679+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MKE": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MKE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:22.164195+00:00"
+    },
+    "2026-12-17|ORD|MLI": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MLI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:22.805932+00:00"
+    },
+    "2026-12-17|ORD|MRY": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MRY",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:23.335284+00:00"
+    },
+    "2026-12-17|ORD|MSN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MSN",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:23.957798+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MSO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MSO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:24.650864+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MSP": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MSP",
+      "status": "ok",
+      "flightCount": 5,
+      "updatedAt": "2026-12-16T18:59:25.226296+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA01TUEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|MSY": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MSY",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:25.584647+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|MYR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "MYR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:26.320552+00:00"
+    },
+    "2026-12-17|ORD|OAK": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "OAK",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:26.674581+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|OGG": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "OGG",
+      "status": "ok",
+      "flightCount": 1,
+      "updatedAt": "2026-12-16T18:59:27.247348+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09HR0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|OKC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "OKC",
+      "status": "ok",
+      "flightCount": 4,
+      "updatedAt": "2026-12-16T18:59:27.895094+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09LQ0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|OMA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "OMA",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:28.474497+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA09NQUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|ONT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ONT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:29.115765+00:00"
+    },
+    "2026-12-17|ORD|ORF": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ORF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:29.791947+00:00"
+    },
+    "2026-12-17|ORD|PBI": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PBI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:30.333141+00:00"
+    },
+    "2026-12-17|ORD|PDX": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PDX",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:30.680473+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|PHL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PHL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:31.170568+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|PHX": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PHX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:31.799878+00:00"
+    },
+    "2026-12-17|ORD|PIA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PIA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:32.314501+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|PIT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PIT",
+      "status": "ok",
+      "flightCount": 4,
+      "updatedAt": "2026-12-16T18:59:33.073352+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1BJVEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|PNS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PNS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:33.693009+00:00"
+    },
+    "2026-12-17|ORD|PSC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PSC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:34.260286+00:00"
+    },
+    "2026-12-17|ORD|PSP": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:34.735074+00:00"
+    },
+    "2026-12-17|ORD|PWM": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "PWM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:35.301892+00:00"
+    },
+    "2026-12-17|ORD|RAP": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "RAP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:35.855047+00:00"
+    },
+    "2026-12-17|ORD|RDM": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "RDM",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:36.485286+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|RDU": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "RDU",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:36.998335+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|RIC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "RIC",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:37.510568+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|RNO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "RNO",
+      "status": "ok",
+      "flightCount": 1,
+      "updatedAt": "2026-12-16T18:59:38.200571+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1JOT0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|ROA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ROA",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:38.947170+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1JPQUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|ROC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "ROC",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:39.589562+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|RSW": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "RSW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:40.295339+00:00"
+    },
+    "2026-12-17|ORD|SAN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SAN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:40.945957+00:00"
+    },
+    "2026-12-17|ORD|SAT": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SAT",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:41.457270+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NBVEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|SAV": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SAV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:41.986867+00:00"
+    },
+    "2026-12-17|ORD|SBA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SBA",
+      "status": "ok",
+      "flightCount": 1,
+      "updatedAt": "2026-12-16T18:59:42.511162+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NCQUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|SBN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SBN",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:43.030770+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|SDF": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SDF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:43.539084+00:00"
+    },
+    "2026-12-17|ORD|SEA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SEA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:44.050082+00:00"
+    },
+    "2026-12-17|ORD|SFO": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SFO",
+      "status": "parser_error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:46.114228+00:00",
+      "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+    },
+    "2026-12-17|ORD|SGF": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SGF",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:46.633044+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|SHV": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SHV",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:47.175776+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|SJC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SJC",
+      "status": "ok",
+      "flightCount": 1,
+      "updatedAt": "2026-12-16T18:59:47.702138+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NKQ0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|SLC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SLC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:48.202330+00:00"
+    },
+    "2026-12-17|ORD|SMF": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SMF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:48.835247+00:00"
+    },
+    "2026-12-17|ORD|SNA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SNA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:49.368423+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|SRQ": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SRQ",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:49.902793+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NSUUIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|STL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "STL",
+      "status": "ok",
+      "flightCount": 4,
+      "updatedAt": "2026-12-16T18:59:50.543270+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NUTEIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|STS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "STS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:51.229106+00:00"
+    },
+    "2026-12-17|ORD|SUN": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SUN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:51.916588+00:00"
+    },
+    "2026-12-17|ORD|SYR": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "SYR",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:52.733641+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1NZUkIBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|TLH": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "TLH",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:53.353565+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|TPA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "TPA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:54.013865+00:00"
+    },
+    "2026-12-17|ORD|TUL": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "TUL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:54.372696+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-17|ORD|TUS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "TUS",
+      "status": "ok",
+      "flightCount": 3,
+      "updatedAt": "2026-12-16T18:59:55.135058+00:00",
+      "searchUrl": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMTcoADICVUFqBRIDT1JEcgUSA1RVU0IBAUgBmAECyAEB&curr=USD&hl=en"
+    },
+    "2026-12-17|ORD|TVC": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "TVC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:55.626910+00:00"
+    },
+    "2026-12-17|ORD|TYS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "TYS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:56.477715+00:00"
+    },
+    "2026-12-17|ORD|VPS": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "VPS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:57.149118+00:00"
+    },
+    "2026-12-17|ORD|XNA": {
+      "date": "2026-12-17",
+      "origin": "ORD",
+      "destination": "XNA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-16T18:59:57.806311+00:00"
     }
   }
 }
