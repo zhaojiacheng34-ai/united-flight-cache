@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T16:40:45.296444+00:00",
+  "generatedAt": "2026-12-17T22:12:21.306598+00:00",
   "flights": [],
   "routes": {
     "2026-12-18|EWR|ABE": {
@@ -404,10 +404,9 @@
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "FAT",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:33.737807+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:02.949690+00:00"
     },
     "2026-12-18|EWR|FLL": {
       "date": "2026-12-18",
@@ -437,28 +436,25 @@
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "GEG",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:35.803418+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:03.512739+00:00"
     },
     "2026-12-18|EWR|GJT": {
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "GJT",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:36.177380+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:04.061249+00:00"
     },
     "2026-12-18|EWR|GRB": {
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "GRB",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:36.728487+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:04.624610+00:00"
     },
     "2026-12-18|EWR|GRR": {
       "date": "2026-12-18",
@@ -496,10 +492,9 @@
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "HHH",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:39.217080+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:05.177283+00:00"
     },
     "2026-12-18|EWR|HLN": {
       "date": "2026-12-18",
@@ -531,7 +526,7 @@
       "destination": "IAD",
       "status": "error",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:41.376675+00:00",
+      "updatedAt": "2026-12-17T22:11:05.644095+00:00",
       "error": "ValueError: Google Flights response did not contain the expected data script"
     },
     "2026-12-18|EWR|IAH": {
@@ -546,10 +541,9 @@
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "ICT",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:42.332428+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:06.221967+00:00"
     },
     "2026-12-18|EWR|IDA": {
       "date": "2026-12-18",
@@ -557,7 +551,7 @@
       "destination": "IDA",
       "status": "error",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:42.680010+00:00",
+      "updatedAt": "2026-12-17T22:11:06.672873+00:00",
       "error": "ValueError: Google Flights response did not contain the expected data script"
     },
     "2026-12-18|EWR|ILM": {
@@ -572,10 +566,9 @@
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "IND",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:43.710448+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:07.273751+00:00"
     },
     "2026-12-18|EWR|JAC": {
       "date": "2026-12-18",
@@ -655,7 +648,7 @@
       "destination": "LIT",
       "status": "error",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:49.329548+00:00",
+      "updatedAt": "2026-12-17T22:11:07.734611+00:00",
       "error": "ValueError: Google Flights response did not contain the expected data script"
     },
     "2026-12-18|EWR|LNK": {
@@ -670,10 +663,9 @@
       "date": "2026-12-18",
       "origin": "EWR",
       "destination": "MAF",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:50.174237+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-17T22:11:08.237119+00:00"
     },
     "2026-12-18|EWR|MCI": {
       "date": "2026-12-18",
@@ -681,7 +673,7 @@
       "destination": "MCI",
       "status": "error",
       "flightCount": 0,
-      "updatedAt": "2026-12-17T01:26:50.528312+00:00",
+      "updatedAt": "2026-12-17T22:11:08.689313+00:00",
       "error": "ValueError: Google Flights response did not contain the expected data script"
     },
     "2026-12-18|EWR|MCO": {
@@ -3638,6 +3630,1152 @@
       "status": "no_results",
       "flightCount": 0,
       "updatedAt": "2026-12-17T16:40:45.046133+00:00"
+    },
+    "2026-12-18|IAD|STL": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "STL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:09.219955+00:00"
+    },
+    "2026-12-18|IAD|STS": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "STS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:09.758938+00:00"
+    },
+    "2026-12-18|IAD|SUN": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "SUN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:10.345245+00:00"
+    },
+    "2026-12-18|IAD|SYR": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "SYR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:10.865302+00:00"
+    },
+    "2026-12-18|IAD|TLH": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "TLH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:11.388812+00:00"
+    },
+    "2026-12-18|IAD|TPA": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "TPA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:11.989128+00:00"
+    },
+    "2026-12-18|IAD|TUL": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "TUL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:12.452311+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|IAD|TUS": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "TUS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:12.906383+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|IAD|TVC": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "TVC",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:13.351188+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|IAD|TYS": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "TYS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:13.796008+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|IAD|VPS": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "VPS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:14.322041+00:00"
+    },
+    "2026-12-18|IAD|XNA": {
+      "date": "2026-12-18",
+      "origin": "IAD",
+      "destination": "XNA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:14.921692+00:00"
+    },
+    "2026-12-18|DEN|ABE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ABE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:15.483510+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ABQ": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ABQ",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:16.179307+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ACK": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ACK",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:16.622993+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ALB": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ALB",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:17.198852+00:00"
+    },
+    "2026-12-18|DEN|AMA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "AMA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:17.727883+00:00"
+    },
+    "2026-12-18|DEN|ANC": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ANC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:18.259994+00:00"
+    },
+    "2026-12-18|DEN|ASE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ASE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:18.817371+00:00"
+    },
+    "2026-12-18|DEN|ATL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ATL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:19.331984+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ATW": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ATW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:19.972265+00:00"
+    },
+    "2026-12-18|DEN|AUS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "AUS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:20.420658+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|AVL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "AVL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:20.956714+00:00"
+    },
+    "2026-12-18|DEN|BDL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BDL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:21.510257+00:00"
+    },
+    "2026-12-18|DEN|BFL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BFL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:21.964765+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|BGR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BGR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:22.406479+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|BHM": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BHM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:22.991251+00:00"
+    },
+    "2026-12-18|DEN|BIL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BIL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:23.437199+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|BIS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BIS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:23.882990+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|BNA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BNA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:24.436006+00:00"
+    },
+    "2026-12-18|DEN|BOI": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BOI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:24.962915+00:00"
+    },
+    "2026-12-18|DEN|BOS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BOS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:25.491838+00:00"
+    },
+    "2026-12-18|DEN|BRO": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BRO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:25.932002+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|BTR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BTR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:26.366016+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|BTV": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BTV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:26.898867+00:00"
+    },
+    "2026-12-18|DEN|BUF": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BUF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:27.498260+00:00"
+    },
+    "2026-12-18|DEN|BWI": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BWI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:28.052915+00:00"
+    },
+    "2026-12-18|DEN|BZN": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "BZN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:28.622796+00:00"
+    },
+    "2026-12-18|DEN|CAE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CAE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:29.130047+00:00"
+    },
+    "2026-12-18|DEN|CHA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CHA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:29.753060+00:00"
+    },
+    "2026-12-18|DEN|CHS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CHS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:30.353215+00:00"
+    },
+    "2026-12-18|DEN|CID": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CID",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:30.804992+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|CLE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CLE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:31.357322+00:00"
+    },
+    "2026-12-18|DEN|CLT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CLT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:31.933235+00:00"
+    },
+    "2026-12-18|DEN|CMH": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CMH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:32.444107+00:00"
+    },
+    "2026-12-18|DEN|COS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "COS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:32.888322+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|CPR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CPR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:33.459213+00:00"
+    },
+    "2026-12-18|DEN|CRP": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CRP",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:34.004456+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|CVG": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CVG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:34.535838+00:00"
+    },
+    "2026-12-18|DEN|CWA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "CWA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:35.080288+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|DCA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "DCA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:35.630728+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|DFW": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "DFW",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:36.066560+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|DLH": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "DLH",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:36.519250+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|DRO": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "DRO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:37.086425+00:00"
+    },
+    "2026-12-18|DEN|DSM": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "DSM",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:37.683522+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|DTW": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "DTW",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:38.137775+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|EGE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "EGE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:38.587883+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ELP": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ELP",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:39.036519+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|EUG": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "EUG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:39.548932+00:00"
+    },
+    "2026-12-18|DEN|EVV": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "EVV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:40.108425+00:00"
+    },
+    "2026-12-18|DEN|EWR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "EWR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:40.556685+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|FAR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "FAR",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:40.996346+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|FAT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "FAT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:41.523349+00:00"
+    },
+    "2026-12-18|DEN|FLL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "FLL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:41.961551+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|FSD": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "FSD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:42.480867+00:00"
+    },
+    "2026-12-18|DEN|FWA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "FWA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:43.052073+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|GEG": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "GEG",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:43.513716+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|GJT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "GJT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:44.090319+00:00"
+    },
+    "2026-12-18|DEN|GRB": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "GRB",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:44.618947+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|GRR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "GRR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:45.185906+00:00"
+    },
+    "2026-12-18|DEN|GSO": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "GSO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:45.768526+00:00"
+    },
+    "2026-12-18|DEN|GSP": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "GSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:46.310364+00:00"
+    },
+    "2026-12-18|DEN|HDN": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "HDN",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:46.762849+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|HHH": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "HHH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:47.259271+00:00"
+    },
+    "2026-12-18|DEN|HLN": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "HLN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:47.750020+00:00"
+    },
+    "2026-12-18|DEN|HNL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "HNL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:48.367824+00:00"
+    },
+    "2026-12-18|DEN|HSV": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "HSV",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:48.807591+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|IAD": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "IAD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:49.378400+00:00"
+    },
+    "2026-12-18|DEN|IAH": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "IAH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:49.921594+00:00"
+    },
+    "2026-12-18|DEN|ICT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ICT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:50.450159+00:00"
+    },
+    "2026-12-18|DEN|IDA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "IDA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:51.055363+00:00"
+    },
+    "2026-12-18|DEN|ILM": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ILM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:51.556149+00:00"
+    },
+    "2026-12-18|DEN|IND": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "IND",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:52.133707+00:00"
+    },
+    "2026-12-18|DEN|JAC": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "JAC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:52.755836+00:00"
+    },
+    "2026-12-18|DEN|JAN": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "JAN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:53.257008+00:00"
+    },
+    "2026-12-18|DEN|JAX": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "JAX",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:53.720388+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|KOA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "KOA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:54.260123+00:00"
+    },
+    "2026-12-18|DEN|LAS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LAS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:54.793396+00:00"
+    },
+    "2026-12-18|DEN|LAX": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LAX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:55.339493+00:00"
+    },
+    "2026-12-18|DEN|LBB": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LBB",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:55.785529+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|LGA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LGA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:56.324394+00:00"
+    },
+    "2026-12-18|DEN|LIH": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LIH",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:56.784573+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|LIT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LIT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:57.232715+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|LNK": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "LNK",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:57.747373+00:00"
+    },
+    "2026-12-18|DEN|MAF": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MAF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:58.305625+00:00"
+    },
+    "2026-12-18|DEN|MCI": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MCI",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:58.759599+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|MCO": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MCO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:59.221576+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|MDT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MDT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:11:59.783776+00:00"
+    },
+    "2026-12-18|DEN|MEM": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MEM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:00.328461+00:00"
+    },
+    "2026-12-18|DEN|MFE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MFE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:00.937807+00:00"
+    },
+    "2026-12-18|DEN|MHT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MHT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:01.372610+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|MIA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MIA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:01.855922+00:00"
+    },
+    "2026-12-18|DEN|MKE": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MKE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:02.491257+00:00"
+    },
+    "2026-12-18|DEN|MLI": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MLI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:03.101721+00:00"
+    },
+    "2026-12-18|DEN|MRY": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MRY",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:03.783581+00:00"
+    },
+    "2026-12-18|DEN|MSN": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MSN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:04.429640+00:00"
+    },
+    "2026-12-18|DEN|MSO": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MSO",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:04.859885+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|MSP": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:05.468510+00:00"
+    },
+    "2026-12-18|DEN|MSY": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MSY",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:06.228904+00:00"
+    },
+    "2026-12-18|DEN|MYR": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "MYR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:06.775530+00:00"
+    },
+    "2026-12-18|DEN|OAK": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "OAK",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:07.315173+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|OGG": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "OGG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:07.889811+00:00"
+    },
+    "2026-12-18|DEN|OKC": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "OKC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:08.456908+00:00"
+    },
+    "2026-12-18|DEN|OMA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "OMA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:09.052832+00:00"
+    },
+    "2026-12-18|DEN|ONT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ONT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:09.503156+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ORD": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ORD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:10.056362+00:00"
+    },
+    "2026-12-18|DEN|ORF": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ORF",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:10.510034+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|PBI": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PBI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:11.087782+00:00"
+    },
+    "2026-12-18|DEN|PDX": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PDX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:11.641962+00:00"
+    },
+    "2026-12-18|DEN|PHL": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PHL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:12.134147+00:00"
+    },
+    "2026-12-18|DEN|PHX": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PHX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:12.681606+00:00"
+    },
+    "2026-12-18|DEN|PIA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PIA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:13.154106+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|PIT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PIT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:13.704556+00:00"
+    },
+    "2026-12-18|DEN|PNS": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PNS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:14.263357+00:00"
+    },
+    "2026-12-18|DEN|PSC": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PSC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:14.751058+00:00"
+    },
+    "2026-12-18|DEN|PSP": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:15.352832+00:00"
+    },
+    "2026-12-18|DEN|PWM": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "PWM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:15.913049+00:00"
+    },
+    "2026-12-18|DEN|RAP": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "RAP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:16.555564+00:00"
+    },
+    "2026-12-18|DEN|RDM": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "RDM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:17.100915+00:00"
+    },
+    "2026-12-18|DEN|RDU": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "RDU",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:17.637095+00:00"
+    },
+    "2026-12-18|DEN|RIC": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "RIC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:18.161003+00:00"
+    },
+    "2026-12-18|DEN|RNO": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "RNO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:18.672547+00:00"
+    },
+    "2026-12-18|DEN|ROA": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ROA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:19.115720+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|ROC": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "ROC",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:19.556823+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|RSW": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "RSW",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:20.069937+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|SAN": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "SAN",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:20.512884+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-18|DEN|SAT": {
+      "date": "2026-12-18",
+      "origin": "DEN",
+      "destination": "SAT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-17T22:12:21.056339+00:00"
     }
   }
 }
