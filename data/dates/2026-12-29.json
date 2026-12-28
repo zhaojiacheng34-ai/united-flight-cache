@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T06:59:52.358132+00:00",
+  "generatedAt": "2026-12-28T19:11:06.320112+00:00",
   "flights": [],
   "routes": {
     "2026-12-29|EWR|ABE": {
@@ -16,19 +16,17 @@
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "ABQ",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:02.388163+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:50.046408+00:00"
     },
     "2026-12-29|EWR|ACK": {
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "ACK",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:02.836896+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:50.518000+00:00"
     },
     "2026-12-29|EWR|ALB": {
       "date": "2026-12-29",
@@ -42,10 +40,9 @@
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "AMA",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:09.965712+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:50.994710+00:00"
     },
     "2026-12-29|EWR|ANC": {
       "date": "2026-12-29",
@@ -59,46 +56,41 @@
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "ASE",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:19.356253+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:51.498814+00:00"
     },
     "2026-12-29|EWR|ATL": {
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "ATL",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:26.390439+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:51.987555+00:00"
     },
     "2026-12-29|EWR|ATW": {
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "ATW",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:33.507923+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:52.668356+00:00"
     },
     "2026-12-29|EWR|AUS": {
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "AUS",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:41.961223+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:53.226741+00:00"
     },
     "2026-12-29|EWR|AVL": {
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "AVL",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:49.093187+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:53.696784+00:00"
     },
     "2026-12-29|EWR|BDL": {
       "date": "2026-12-29",
@@ -112,10 +104,9 @@
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "BFL",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:50:56.493074+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:54.378248+00:00"
     },
     "2026-12-29|EWR|BGR": {
       "date": "2026-12-29",
@@ -129,10 +120,9 @@
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "BHM",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:51:04.419858+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:54.850103+00:00"
     },
     "2026-12-29|EWR|BIL": {
       "date": "2026-12-29",
@@ -154,10 +144,9 @@
       "date": "2026-12-29",
       "origin": "EWR",
       "destination": "BNA",
-      "status": "error",
+      "status": "no_results",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:51:05.731788+00:00",
-      "error": "ValueError: Google Flights response did not contain the expected data script"
+      "updatedAt": "2026-12-28T19:09:55.404233+00:00"
     },
     "2026-12-29|EWR|BOI": {
       "date": "2026-12-29",
@@ -173,7 +162,7 @@
       "destination": "BOS",
       "status": "error",
       "flightCount": 0,
-      "updatedAt": "2026-12-28T06:51:06.499015+00:00",
+      "updatedAt": "2026-12-28T19:09:55.941474+00:00",
       "error": "ValueError: Google Flights response did not contain the expected data script"
     },
     "2026-12-29|EWR|BRO": {
@@ -1288,6 +1277,1117 @@
       "status": "error",
       "flightCount": 0,
       "updatedAt": "2026-12-28T06:59:52.107921+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|ABE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ABE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:56.452746+00:00"
+    },
+    "2026-12-29|ORD|ABQ": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ABQ",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:56.933556+00:00"
+    },
+    "2026-12-29|ORD|ACK": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ACK",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:57.337710+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|ALB": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ALB",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:57.840840+00:00"
+    },
+    "2026-12-29|ORD|AMA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "AMA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:58.312485+00:00"
+    },
+    "2026-12-29|ORD|ANC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ANC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:58.846477+00:00"
+    },
+    "2026-12-29|ORD|ASE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ASE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:09:59.454367+00:00"
+    },
+    "2026-12-29|ORD|ATL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ATL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:00.019497+00:00"
+    },
+    "2026-12-29|ORD|ATW": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ATW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:00.509436+00:00"
+    },
+    "2026-12-29|ORD|AUS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "AUS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:00.997553+00:00"
+    },
+    "2026-12-29|ORD|AVL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "AVL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:01.616429+00:00"
+    },
+    "2026-12-29|ORD|BDL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BDL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:02.015808+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|BFL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BFL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:02.495263+00:00"
+    },
+    "2026-12-29|ORD|BGR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BGR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:03.157186+00:00"
+    },
+    "2026-12-29|ORD|BHM": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BHM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:03.694184+00:00"
+    },
+    "2026-12-29|ORD|BIL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BIL",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:04.266086+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|BIS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BIS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:04.777688+00:00"
+    },
+    "2026-12-29|ORD|BNA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BNA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:05.332109+00:00"
+    },
+    "2026-12-29|ORD|BOI": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BOI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:05.831605+00:00"
+    },
+    "2026-12-29|ORD|BOS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BOS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:06.300072+00:00"
+    },
+    "2026-12-29|ORD|BRO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BRO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:06.794756+00:00"
+    },
+    "2026-12-29|ORD|BTR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BTR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:07.314306+00:00"
+    },
+    "2026-12-29|ORD|BTV": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BTV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:07.793639+00:00"
+    },
+    "2026-12-29|ORD|BUF": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BUF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:08.235062+00:00"
+    },
+    "2026-12-29|ORD|BWI": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BWI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:08.829630+00:00"
+    },
+    "2026-12-29|ORD|BZN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "BZN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:09.328333+00:00"
+    },
+    "2026-12-29|ORD|CAE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CAE",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:09.730663+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|CHA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CHA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:10.271966+00:00"
+    },
+    "2026-12-29|ORD|CHS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CHS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:10.973873+00:00"
+    },
+    "2026-12-29|ORD|CID": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CID",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:11.470289+00:00"
+    },
+    "2026-12-29|ORD|CLE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CLE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:11.949747+00:00"
+    },
+    "2026-12-29|ORD|CLT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CLT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:12.609312+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|CMH": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CMH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:13.188310+00:00"
+    },
+    "2026-12-29|ORD|COS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "COS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:13.710878+00:00"
+    },
+    "2026-12-29|ORD|CPR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CPR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:14.195584+00:00"
+    },
+    "2026-12-29|ORD|CRP": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CRP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:14.673159+00:00"
+    },
+    "2026-12-29|ORD|CVG": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CVG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:15.195155+00:00"
+    },
+    "2026-12-29|ORD|CWA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "CWA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:15.755787+00:00"
+    },
+    "2026-12-29|ORD|DCA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "DCA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:16.144278+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|DFW": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "DFW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:16.592260+00:00"
+    },
+    "2026-12-29|ORD|DLH": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "DLH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:17.182387+00:00"
+    },
+    "2026-12-29|ORD|DRO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "DRO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:17.769593+00:00"
+    },
+    "2026-12-29|ORD|DSM": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "DSM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:18.259286+00:00"
+    },
+    "2026-12-29|ORD|DTW": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "DTW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:18.804685+00:00"
+    },
+    "2026-12-29|ORD|EGE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "EGE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:19.303362+00:00"
+    },
+    "2026-12-29|ORD|ELP": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ELP",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:19.704233+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|EUG": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "EUG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:20.217271+00:00"
+    },
+    "2026-12-29|ORD|EVV": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "EVV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:20.802944+00:00"
+    },
+    "2026-12-29|ORD|EWR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "EWR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:21.308051+00:00"
+    },
+    "2026-12-29|ORD|FAR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "FAR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:21.817243+00:00"
+    },
+    "2026-12-29|ORD|FAT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "FAT",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:22.215515+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|FLL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "FLL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:22.693261+00:00"
+    },
+    "2026-12-29|ORD|FSD": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "FSD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:23.233402+00:00"
+    },
+    "2026-12-29|ORD|FWA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "FWA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:23.754706+00:00"
+    },
+    "2026-12-29|ORD|GEG": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "GEG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:24.220874+00:00"
+    },
+    "2026-12-29|ORD|GJT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "GJT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:24.785235+00:00"
+    },
+    "2026-12-29|ORD|GRB": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "GRB",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:25.721829+00:00"
+    },
+    "2026-12-29|ORD|GRR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "GRR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:26.254776+00:00"
+    },
+    "2026-12-29|ORD|GSO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "GSO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:26.712249+00:00"
+    },
+    "2026-12-29|ORD|GSP": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "GSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:27.231810+00:00"
+    },
+    "2026-12-29|ORD|HDN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "HDN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:27.839999+00:00"
+    },
+    "2026-12-29|ORD|HHH": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "HHH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:28.464166+00:00"
+    },
+    "2026-12-29|ORD|HLN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "HLN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:29.010670+00:00"
+    },
+    "2026-12-29|ORD|HNL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "HNL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:29.538151+00:00"
+    },
+    "2026-12-29|ORD|HSV": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "HSV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:30.024635+00:00"
+    },
+    "2026-12-29|ORD|IAD": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "IAD",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:30.494820+00:00"
+    },
+    "2026-12-29|ORD|IAH": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "IAH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:30.962959+00:00"
+    },
+    "2026-12-29|ORD|ICT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ICT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:31.451790+00:00"
+    },
+    "2026-12-29|ORD|IDA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "IDA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:31.944730+00:00"
+    },
+    "2026-12-29|ORD|ILM": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ILM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:32.437986+00:00"
+    },
+    "2026-12-29|ORD|IND": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "IND",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:32.928152+00:00"
+    },
+    "2026-12-29|ORD|JAC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "JAC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:33.379371+00:00"
+    },
+    "2026-12-29|ORD|JAN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "JAN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:33.980269+00:00"
+    },
+    "2026-12-29|ORD|JAX": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "JAX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:34.475037+00:00"
+    },
+    "2026-12-29|ORD|KOA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "KOA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:34.948221+00:00"
+    },
+    "2026-12-29|ORD|LAS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LAS",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:35.447640+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|LAX": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LAX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:35.948291+00:00"
+    },
+    "2026-12-29|ORD|LBB": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LBB",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:36.461520+00:00"
+    },
+    "2026-12-29|ORD|LGA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LGA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:37.095269+00:00"
+    },
+    "2026-12-29|ORD|LIH": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LIH",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:37.546885+00:00"
+    },
+    "2026-12-29|ORD|LIT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LIT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:38.175163+00:00"
+    },
+    "2026-12-29|ORD|LNK": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "LNK",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:38.720219+00:00"
+    },
+    "2026-12-29|ORD|MAF": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MAF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:39.177508+00:00"
+    },
+    "2026-12-29|ORD|MCI": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MCI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:39.727117+00:00"
+    },
+    "2026-12-29|ORD|MCO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MCO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:40.255726+00:00"
+    },
+    "2026-12-29|ORD|MDT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MDT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:40.753498+00:00"
+    },
+    "2026-12-29|ORD|MEM": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MEM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:41.301821+00:00"
+    },
+    "2026-12-29|ORD|MFE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MFE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:41.829927+00:00"
+    },
+    "2026-12-29|ORD|MHT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MHT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:42.367907+00:00"
+    },
+    "2026-12-29|ORD|MIA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MIA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:42.835114+00:00"
+    },
+    "2026-12-29|ORD|MKE": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MKE",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:43.508586+00:00"
+    },
+    "2026-12-29|ORD|MLI": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MLI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:44.053496+00:00"
+    },
+    "2026-12-29|ORD|MRY": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MRY",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:44.581576+00:00"
+    },
+    "2026-12-29|ORD|MSN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MSN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:45.061932+00:00"
+    },
+    "2026-12-29|ORD|MSO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MSO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:45.549793+00:00"
+    },
+    "2026-12-29|ORD|MSP": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:46.009160+00:00"
+    },
+    "2026-12-29|ORD|MSY": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MSY",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:46.558452+00:00"
+    },
+    "2026-12-29|ORD|MYR": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "MYR",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:47.022160+00:00"
+    },
+    "2026-12-29|ORD|OAK": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "OAK",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:47.447651+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|OGG": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "OGG",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:47.975801+00:00"
+    },
+    "2026-12-29|ORD|OKC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "OKC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:48.534110+00:00"
+    },
+    "2026-12-29|ORD|OMA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "OMA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:49.004598+00:00"
+    },
+    "2026-12-29|ORD|ONT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ONT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:49.462185+00:00"
+    },
+    "2026-12-29|ORD|ORF": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ORF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:49.928811+00:00"
+    },
+    "2026-12-29|ORD|PBI": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PBI",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:50.486717+00:00"
+    },
+    "2026-12-29|ORD|PDX": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PDX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:50.998099+00:00"
+    },
+    "2026-12-29|ORD|PHL": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PHL",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:51.461447+00:00"
+    },
+    "2026-12-29|ORD|PHX": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PHX",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:51.935454+00:00"
+    },
+    "2026-12-29|ORD|PIA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PIA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:52.423633+00:00"
+    },
+    "2026-12-29|ORD|PIT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PIT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:52.911321+00:00"
+    },
+    "2026-12-29|ORD|PNS": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PNS",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:53.389187+00:00"
+    },
+    "2026-12-29|ORD|PSC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PSC",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:53.780783+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|PSP": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PSP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:54.255604+00:00"
+    },
+    "2026-12-29|ORD|PWM": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "PWM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:54.794591+00:00"
+    },
+    "2026-12-29|ORD|RAP": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "RAP",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:55.251896+00:00"
+    },
+    "2026-12-29|ORD|RDM": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "RDM",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:55.741061+00:00"
+    },
+    "2026-12-29|ORD|RDU": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "RDU",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:56.254401+00:00"
+    },
+    "2026-12-29|ORD|RIC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "RIC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:56.762492+00:00"
+    },
+    "2026-12-29|ORD|RNO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "RNO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:57.254985+00:00"
+    },
+    "2026-12-29|ORD|ROA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ROA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:57.846176+00:00"
+    },
+    "2026-12-29|ORD|ROC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "ROC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:58.330512+00:00"
+    },
+    "2026-12-29|ORD|RSW": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "RSW",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:58.816909+00:00"
+    },
+    "2026-12-29|ORD|SAN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SAN",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:59.219788+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|SAT": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SAT",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:10:59.816557+00:00"
+    },
+    "2026-12-29|ORD|SAV": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SAV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:00.336215+00:00"
+    },
+    "2026-12-29|ORD|SBA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SBA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:00.798532+00:00"
+    },
+    "2026-12-29|ORD|SBN": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SBN",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:01.317337+00:00"
+    },
+    "2026-12-29|ORD|SDF": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SDF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:01.884314+00:00"
+    },
+    "2026-12-29|ORD|SEA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SEA",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:02.361907+00:00"
+    },
+    "2026-12-29|ORD|SFO": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SFO",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:02.823559+00:00"
+    },
+    "2026-12-29|ORD|SGF": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SGF",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:03.411353+00:00"
+    },
+    "2026-12-29|ORD|SHV": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SHV",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:03.878716+00:00"
+    },
+    "2026-12-29|ORD|SJC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SJC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:04.340770+00:00"
+    },
+    "2026-12-29|ORD|SLC": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SLC",
+      "status": "no_results",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:04.802121+00:00"
+    },
+    "2026-12-29|ORD|SMF": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SMF",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:05.292656+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|SNA": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SNA",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:05.681637+00:00",
+      "error": "ValueError: Google Flights response did not contain the expected data script"
+    },
+    "2026-12-29|ORD|SRQ": {
+      "date": "2026-12-29",
+      "origin": "ORD",
+      "destination": "SRQ",
+      "status": "error",
+      "flightCount": 0,
+      "updatedAt": "2026-12-28T19:11:06.069921+00:00",
       "error": "ValueError: Google Flights response did not contain the expected data script"
     }
   }
