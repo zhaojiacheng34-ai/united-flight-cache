@@ -2,25 +2,25 @@
   "schemaVersion": 2,
   "source": "fast-flights",
   "provider": "Google Flights results via fast-flights",
-  "generatedAt": "2026-12-30T11:58:42.529270+00:00",
+  "generatedAt": "2026-12-30T23:41:14.020665+00:00",
   "horizonStart": "2026-12-31",
   "horizonEnd": "2027-02-28",
   "totalRouteDates": 62640,
-  "attemptedRouteDates": 298,
-  "coveredRouteDates": 236,
+  "attemptedRouteDates": 435,
+  "coveredRouteDates": 348,
   "parserErrorRouteDates": 0,
-  "otherErrorRouteDates": 62,
+  "otherErrorRouteDates": 87,
   "flightCount": 8,
-  "coveragePercent": 0.48,
-  "usableCoveragePercent": 0.38,
+  "coveragePercent": 0.69,
+  "usableCoveragePercent": 0.56,
   "dates": {
     "2026-12-31": {
       "flightCount": 8,
-      "attemptedRouteDates": 298,
-      "coveredRouteDates": 236,
+      "attemptedRouteDates": 435,
+      "coveredRouteDates": 348,
       "parserErrorRouteDates": 0,
-      "otherErrorRouteDates": 62,
-      "generatedAt": "2026-12-30T11:58:42.529270+00:00"
+      "otherErrorRouteDates": 87,
+      "generatedAt": "2026-12-30T23:41:14.020665+00:00"
     }
   }
 }
